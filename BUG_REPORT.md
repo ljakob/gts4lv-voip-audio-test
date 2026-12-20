@@ -24,7 +24,9 @@ The `AudioTrack` cannot be created at all
 (`UnsupportedOperationException: Cannot create AudioTrack`). VoIP apps that
 open their player at 16 kHz get no player and stay silent, on speaker and on
 Bluetooth. Observed with Groundwire 5.7.7 (OpenSL ES: `cannot realize player:
-unsupported content`) and Google Meet; media playback is fine.
+unsupported content`); media playback is fine.
+
+Reported upstream: https://github.com/LineageOS/issues/issues/1414
 
 The audio policy routes the track to the `voip_rx` mix port
 (`AUDIO_OUTPUT_FLAG_DIRECT|AUDIO_OUTPUT_FLAG_VOIP_RX`, declared in
