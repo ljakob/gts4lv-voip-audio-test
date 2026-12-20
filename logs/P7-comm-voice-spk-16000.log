@@ -1,0 +1,46 @@
+12-20 17:10:33.596 I/VoipAudioTest(): label: P7-comm-voice-spk-16000
+12-20 17:10:33.596 I/VoipAudioTest(): intent: action=play secs=5 mode=IN_COMMUNICATION out=SPEAKER usage=VOICE_COMMUNICATION source=VOICE_COMMUNICATION rate=16000
+12-20 17:10:33.597 D/audio_hw_primary(): adev_set_parameters: enter: call_state=1;vsid=297816064
+12-20 17:10:33.597 D/audio_hw_primary(): adev_set_mode: mode 3 , prev_mode 0 
+12-20 17:10:33.597 V/audio_hw_sec(): sec_handle_voip_mode: AUDIO_MODE_IN_COMMUNICATION
+12-20 17:10:33.597 D/audio_hw_sec(): sec_set_sound_trigger_suspend_state suspend_state 0x10
+12-20 17:10:33.631 D/audio_hw_primary(): adev_create_audio_patch: enter: num sources 1, num_sinks 1, handle 1
+12-20 17:10:33.631 D/audio_hw_primary(): adev_create_audio_patch: Playback patch from mix handle 13 to device 2
+12-20 17:10:33.631 D/audio_hw_primary(): update_patch: enter
+12-20 17:10:33.631 D/audio_hw_primary(): route_output_stream: enter: usecase(2: low-latency-playback) devices 2
+12-20 17:10:33.664 D/audio_hw_primary(): adev_create_audio_patch: enter: num sources 1, num_sinks 1, handle 1
+12-20 17:10:33.664 D/audio_hw_primary(): adev_create_audio_patch: Playback patch from mix handle 13 to device 2
+12-20 17:10:33.664 D/audio_hw_primary(): update_patch: enter
+12-20 17:10:33.664 D/audio_hw_primary(): route_output_stream: enter: usecase(2: low-latency-playback) devices 2
+12-20 17:10:33.710 I/VoipAudioTest(): setMode(IN_COMMUNICATION) -> getMode()=IN_COMMUNICATION
+12-20 17:10:33.730 I/VoipAudioTest(): available communication devices: [SPEAKER#2]
+12-20 17:10:33.734 I/VoipAudioTest(): setCommunicationDevice(SPEAKER#2) -> true
+12-20 17:10:33.742 I/VoipAudioTest(): state mode=IN_COMMUNICATION commDevice=SPEAKER#2 voiceCallVol=12/15 musicVol=12/25 micMute=false
+12-20 17:10:33.742 I/VoipAudioTest(): START play=true record=false loopback=false mode=IN_COMMUNICATION out=SPEAKER usage=VOICE_COMMUNICATION source=VOICE_COMMUNICATION rate=16000
+12-20 17:10:33.747 I/AudioFlinger(): openOutput() this 0x744374c010, module 10 Device AUDIO_DEVICE_OUT_SPEAKER, @:, SamplingRate 16000, Format 0x000001, Channels 0x1, flags 0x8001
+12-20 17:10:33.747 D/audio_hw_primary(): adev_open_output_stream: enter: format(0x1) sample_rate(16000) channel_mask(0x1) devices(0x2) flags(0x8001)        stream_handle(0xefc4eb00) address()
+12-20 17:10:33.747 I/audio_hw_utils(): set_app_type_cfg app_type_cfg->app_type 69946, app_type_cfg->sample_rate 16000, app_type_cfg->bit_width 16
+12-20 17:10:33.751 D/audio_hw_primary(): adev_open_output_stream: Stream (0xefc4eb00) picks up usecase (voip-call)
+12-20 17:10:33.751 D/audio_hw_primary(): io_streams_map_insert: Added stream in io_streams_map with handle 197
+12-20 17:10:33.753 I/AudioFlinger(): HAL output buffer size 320 frames, normal sink buffer size 320 frames
+12-20 17:10:33.753 D/AudioFlinger(): Failed to add event callback
+12-20 17:10:33.754 I/AudioFlinger(): AudioFlinger's thread 0x73b374f820 tid=14505 ready to run
+12-20 17:10:33.756 D/audio_hw_primary(): out_standby: enter: stream (0xefc4eb00) usecase(44: voip-call)
+12-20 17:10:33.756 D/audio_hw_primary(): out_standby: exit
+12-20 17:10:33.764 E/AudioFlinger(): Error when retrieving output stream latency
+12-20 17:10:33.766 E/AudioTrack(): createTrack_l(0): AudioFlinger could not create track, status: -2147483648 output 0
+12-20 17:10:33.769 I/VoipAudioTest(): ERROR building AudioTrack: java.lang.UnsupportedOperationException: Cannot create AudioTrack
+12-20 17:10:33.769 D/audio_hw_primary(): out_set_parameters: enter: usecase(44: voip-call) kvpairs: closing=true;exiting=1
+12-20 17:10:33.769 D/audio_hw_primary(): out_set_parameters: usecase(voip-call) new controller/stream (0/0)
+12-20 17:10:33.771 D/audio_hw_primary(): adev_close_output_stream: enter:stream_handle(voip-call)
+12-20 17:10:33.771 D/audio_hw_primary(): io_streams_map_remove: Removed stream with handle 197
+12-20 17:10:33.771 E/audio_hw_primary(): adev_close_output_stream: Compress voip output cannot be closed, error:-22
+12-20 17:10:38.750 I/VoipAudioTest(): STOP
+12-20 17:10:38.770 I/VoipAudioTest(): state mode=IN_COMMUNICATION commDevice=SPEAKER#2 voiceCallVol=12/15 musicVol=12/25 micMute=false
+12-20 17:10:39.605 D/audio_hw_primary(): adev_set_parameters: enter: call_state=1;vsid=297816064
+12-20 17:10:39.605 D/audio_hw_primary(): adev_set_mode: mode 0 , prev_mode 3 
+12-20 17:10:39.605 D/audio_hw_sec(): sec_set_sound_trigger_suspend_state suspend_state 0x0
+12-20 17:10:39.644 D/audio_hw_primary(): adev_create_audio_patch: enter: num sources 1, num_sinks 1, handle 1
+12-20 17:10:39.644 D/audio_hw_primary(): adev_create_audio_patch: Playback patch from mix handle 13 to device 2
+12-20 17:10:39.644 D/audio_hw_primary(): update_patch: enter
+12-20 17:10:39.644 D/audio_hw_primary(): route_output_stream: enter: usecase(2: low-latency-playback) devices 2

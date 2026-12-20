@@ -1,0 +1,211 @@
+12-20 17:13:02.105 I/VoipAudioTest(): label: C2-comm-voice-voice-16000
+12-20 17:13:02.106 I/VoipAudioTest(): intent: action=call secs=8 mode=IN_COMMUNICATION out=SPEAKER usage=VOICE_COMMUNICATION source=VOICE_COMMUNICATION rate=16000
+12-20 17:13:02.108 D/audio_hw_primary(): adev_set_parameters: enter: call_state=1;vsid=297816064
+12-20 17:13:02.108 D/audio_hw_primary(): adev_set_mode: mode 3 , prev_mode 0 
+12-20 17:13:02.108 V/audio_hw_sec(): sec_handle_voip_mode: AUDIO_MODE_IN_COMMUNICATION
+12-20 17:13:02.108 D/audio_hw_sec(): sec_set_sound_trigger_suspend_state suspend_state 0x10
+12-20 17:13:02.149 D/audio_hw_primary(): adev_create_audio_patch: enter: num sources 1, num_sinks 1, handle 1
+12-20 17:13:02.149 D/audio_hw_primary(): adev_create_audio_patch: Playback patch from mix handle 13 to device 2
+12-20 17:13:02.149 D/audio_hw_primary(): update_patch: enter
+12-20 17:13:02.149 D/audio_hw_primary(): route_output_stream: enter: usecase(2: low-latency-playback) devices 2
+12-20 17:13:02.181 D/audio_hw_primary(): adev_create_audio_patch: enter: num sources 1, num_sinks 1, handle 1
+12-20 17:13:02.181 D/audio_hw_primary(): adev_create_audio_patch: Playback patch from mix handle 13 to device 2
+12-20 17:13:02.181 D/audio_hw_primary(): update_patch: enter
+12-20 17:13:02.181 D/audio_hw_primary(): route_output_stream: enter: usecase(2: low-latency-playback) devices 2
+12-20 17:13:02.223 I/VoipAudioTest(): setMode(IN_COMMUNICATION) -> getMode()=IN_COMMUNICATION
+12-20 17:13:02.235 I/VoipAudioTest(): available communication devices: [SPEAKER#2]
+12-20 17:13:02.239 I/VoipAudioTest(): setCommunicationDevice(SPEAKER#2) -> true
+12-20 17:13:02.246 I/VoipAudioTest(): state mode=IN_COMMUNICATION commDevice=SPEAKER#2 voiceCallVol=12/15 musicVol=12/25 micMute=false
+12-20 17:13:02.246 I/VoipAudioTest(): START play=true record=true loopback=false mode=IN_COMMUNICATION out=SPEAKER usage=VOICE_COMMUNICATION source=VOICE_COMMUNICATION rate=16000
+12-20 17:13:02.252 I/AudioFlinger(): openOutput() this 0x744374c010, module 10 Device AUDIO_DEVICE_OUT_SPEAKER, @:, SamplingRate 16000, Format 0x000001, Channels 0x1, flags 0x8001
+12-20 17:13:02.252 D/audio_hw_primary(): adev_open_output_stream: enter: format(0x1) sample_rate(16000) channel_mask(0x1) devices(0x2) flags(0x8001)        stream_handle(0xefc4a7e0) address()
+12-20 17:13:02.252 I/audio_hw_utils(): set_app_type_cfg app_type_cfg->app_type 69946, app_type_cfg->sample_rate 16000, app_type_cfg->bit_width 16
+12-20 17:13:02.252 D/audio_hw_primary(): adev_open_output_stream: Stream (0xefc4a7e0) picks up usecase (voip-call)
+12-20 17:13:02.252 D/audio_hw_primary(): io_streams_map_insert: Added stream in io_streams_map with handle 229
+12-20 17:13:02.254 I/AudioFlinger(): HAL output buffer size 320 frames, normal sink buffer size 320 frames
+12-20 17:13:02.255 D/AudioFlinger(): Failed to add event callback
+12-20 17:13:02.255 I/AudioFlinger(): AudioFlinger's thread 0x73b374b010 tid=14750 ready to run
+12-20 17:13:02.260 D/audio_hw_primary(): out_standby: enter: stream (0xefc4a7e0) usecase(44: voip-call)
+12-20 17:13:02.260 D/audio_hw_primary(): out_standby: exit
+12-20 17:13:02.266 E/AudioFlinger(): Error when retrieving output stream latency
+12-20 17:13:02.267 E/AudioTrack(): createTrack_l(0): AudioFlinger could not create track, status: -2147483648 output 0
+12-20 17:13:02.269 D/audio_hw_primary(): adev_open_input_stream: enter: sample_rate(16000) channel_mask(0x10) devices(0x80000080)        stream_handle(0xf04863d0) io_handle(174) source(7) format 1
+12-20 17:13:02.269 I/VoipAudioTest(): ERROR building AudioTrack: java.lang.UnsupportedOperationException: Cannot create AudioTrack
+12-20 17:13:02.269 W/audio_hw_utils(): audio_extn_utils_update_stream_input_app_type_cfg: App type could not be selected. Falling back to default
+12-20 17:13:02.269 D/audio_hw_primary(): io_streams_map_insert: Added stream in io_streams_map with handle 174
+12-20 17:13:02.269 D/audio_hw_primary(): adev_open_input_stream: preprocessing_latency = 0
+12-20 17:13:02.271 I/AudioFlinger(): AudioFlinger's thread 0x75818f5a78 tid=14751 ready to run
+12-20 17:13:02.272 D/audio_hw_primary(): in_standby: enter: stream (0xf04863d0) usecase(35: audio-record-voip)
+12-20 17:13:02.274 D/audio_hw_primary(): in_standby: enter: stream (0xf04863d0) usecase(35: audio-record-voip)
+12-20 17:13:02.281 D/audio_hw_primary(): out_set_parameters: enter: usecase(44: voip-call) kvpairs: closing=true;exiting=1
+12-20 17:13:02.281 D/audio_hw_primary(): out_set_parameters: usecase(voip-call) new controller/stream (0/0)
+12-20 17:13:02.283 D/audio_hw_primary(): adev_close_output_stream: enter:stream_handle(voip-call)
+12-20 17:13:02.283 D/audio_hw_primary(): io_streams_map_remove: Removed stream with handle 229
+12-20 17:13:02.283 E/audio_hw_primary(): adev_close_output_stream: Compress voip output cannot be closed, error:-22
+12-20 17:13:02.295 I/VoipAudioTest(): AudioRecord source=VOICE_COMMUNICATION rate=16000 minBuf=1280 state=1 session=777
+12-20 17:13:02.299 D/audio_hw_primary(): adev_create_audio_patch: enter: num sources 1, num_sinks 1, handle 0
+12-20 17:13:02.299 D/audio_hw_primary(): adev_create_audio_patch: Capture patch from device 80000080 to mix 174
+12-20 17:13:02.299 D/audio_hw_primary(): update_patch: enter
+12-20 17:13:02.299 I/audio_hw_sec(): sec_route_input_stream: enter: in->is_st_session(0)
+12-20 17:13:02.299 D/audio_hw_primary(): route_input_stream: exit: status(0)
+12-20 17:13:02.299 D/audio_hw_primary(): adev_create_audio_patch: Added a new patch with handle 15
+12-20 17:13:02.307 D/audio_hw_primary(): AEC enable 1
+12-20 17:13:02.307 D/audio_hw_primary(): NS enable 1
+12-20 17:13:02.310 D/audio_hw_sec(): sec_set_sound_trigger_suspend_state suspend_state 0x30
+12-20 17:13:02.310 D/audio_hw_primary(): select_devices for use case (voip-call)
+12-20 17:13:02.310 V/audio_hw_sec(): sec_platform_get_output_snd_device_for_voip: enter: output devices(0x2)
+12-20 17:13:02.310 V/audio_hw_sec(): sec_platform_get_output_snd_device_for_voip: VoIP app using MODE_IN_COMMUNICATION
+12-20 17:13:02.310 V/audio_hw_sec(): sec_platform_get_input_snd_device_for_voip: enter: out_device(0x2)
+12-20 17:13:02.310 V/audio_hw_sec(): sec_platform_get_input_snd_device_for_voip: VoIP app using MODE_IN_COMMUNICATION
+12-20 17:13:02.310 D/audio_route(): Apply path: echo-reference-voip speaker
+12-20 17:13:02.313 V/audio_hw_sec(): sec_platform_get_output_snd_device_for_voip: enter: output devices(0x2)
+12-20 17:13:02.313 V/audio_hw_sec(): sec_platform_get_output_snd_device_for_voip: VoIP app using MODE_IN_COMMUNICATION
+12-20 17:13:02.313 V/audio_hw_sec(): sec_platform_get_output_snd_device_for_voip: enter: output devices(0x2)
+12-20 17:13:02.313 V/audio_hw_sec(): sec_platform_get_output_snd_device_for_voip: VoIP app using MODE_IN_COMMUNICATION
+12-20 17:13:02.313 D/audio_hw_primary(): check_usecases_codec_backend:becf: force routing 1
+12-20 17:13:02.313 D/audio_hw_primary(): check_usecases_codec_backend:becf: (81) check_usecases curr device: voip-comm-speaker, usecase device: backends match 0
+12-20 17:13:02.313 D/audio_hw_primary(): check_usecases_codec_backend:becf: check_usecases num.of Usecases to switch 0
+12-20 17:13:02.313 V/audio_hw_sec(): sec_dsm_spkr_prot_control_tx_topology() enable:1, dsm_is_enabled:0
+12-20 17:13:02.313 D/audio_hw_primary(): enable_snd_device: snd_device(277: vi-feedback)
+12-20 17:13:02.313 D/audio_route(): Apply path: vi-feedback
+12-20 17:13:02.313 D/audio_hw_utils(): audio_extn_utils_send_app_type_cfg: usecase->in_snd_device vi-feedback
+12-20 17:13:02.314 I/audio_hw_utils(): send_app_type_cfg_for_device default app_type 69938, acdb_dev_id 102, sample_rate 48000, snd_device_be_idx 72
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> send_audio_cal, acdb_id = 102, path = 1, app id = 0x11132, sample rate = 48000, afe_sample_rate = 48000
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> send_asm_topology
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_STREAM_TOPOLOGY_ID
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> send_adm_topology
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_COMMON_TOPOLOGY_ID
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> send_audtable
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_COMMON_TABLE_SIZE
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_COMMON_TABLE
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> AUDIO_SET_AUDPROC_CAL cal_type[11] acdb_id[102] app_type[69938]
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_STREAM_TABLE_SIZE
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> send_audstrmtable
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_STREAM_TABLE_V2
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> audstrm_cal->cal_type.cal_data.cal_size = 16
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> send_afe_topology
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_TOPOLOGY_ID
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> GET_AFE_TOPOLOGY_ID for adcd_id 102, Topology Id 112fb
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> send_afe_cal
+12-20 17:13:02.314 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_COMMON_TABLE_SIZE
+12-20 17:13:02.315 D/ACDB-LOADER(): Error: ACDB_CMD_GET_AFE_COMMON_TABLE_SIZE Returned = -19
+12-20 17:13:02.315 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_COMMON_TABLE
+12-20 17:13:02.315 D/ACDB-LOADER(): Error: ACDB AFE returned = -19
+12-20 17:13:02.315 D/ACDB-LOADER(): ACDB -> AUDIO_SET_AFE_CAL cal_type[17] acdb_id[102]
+12-20 17:13:02.315 D/ACDB-LOADER(): ACDB -> send_hw_delay : acdb_id = 102 path = 1
+12-20 17:13:02.315 D/ACDB-LOADER(): ACDB -> ACDB_AVSYNC_INFO: ACDB_CMD_GET_DEVICE_PROPERTY
+12-20 17:13:02.315 D/audio_hw_primary(): enable_audio_route: apply mixer and update path: spkr-vi-feedback
+12-20 17:13:02.315 D/audio_route(): Apply path: spkr-vi-feedback
+12-20 17:13:02.317 I/VoipAudioTest(): record startRecording(): recordingState=3 routed=BUILTIN_MIC#13
+12-20 17:13:02.360 V/audio_hw_sec(): sec_dsm_spkr_prot_control_tx_topology() dsm enabled (c:0 d:1 m:3)
+12-20 17:13:02.360 D/audio_hw_primary(): enable_snd_device: snd_device(80: voip-comm-speaker)
+12-20 17:13:02.360 D/audio_route(): Apply path: voip-comm-speaker
+12-20 17:13:02.393 D/audio_hw_primary(): check_usecases_capture_codec_backend:becf: force routing 0
+12-20 17:13:02.393 D/audio_hw_primary(): enable_snd_device: snd_device(224: voip-comm-speaker-mic)
+12-20 17:13:02.394 D/audio_route(): Apply path: voip-comm-speaker-mic
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> send_voice_cal, acdb_rx = 15, acdb_tx = 58, feature_set = 0
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> send_voice_rx_topology
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOCPROC_COMMON_TOPOLOGY_ID
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_TARGET_SPECIFIC_DEVICE_INFO
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> ACDB_CHANNEL_MAPPING_CONFIG: GET_DEVICE_PROPERTY
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> send_voice_tx_topology
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOCPROC_COMMON_TOPOLOGY_ID
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_TARGET_SPECIFIC_DEVICE_INFO
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> ACDB_CHANNEL_MAPPING_CONFIG: GET_DEVICE_PROPERTY
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> AUDIO_SET_SIDETONE_IIR_CAL
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_DATA
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> AUDIO_SET_SIDETONE_CAL
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> send_voice_columns, rxacdb_id 15, txacdb_id 58, table 5
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOC_COLUMNS_INFO_V2
+12-20 17:13:02.399 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOC_PROC_STATIC_TABLE_SIZE
+12-20 17:13:02.399 D/android.hardware.audio.service(): ACDBFILE_MGR: Property for the pid 0001327F not found
+12-20 17:13:02.399 D/android.hardware.audio.service(): ACDB_COMMAND: Failed to fetch the property info for pid 0001327F 
+12-20 17:13:02.400 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOC_PROC_STATIC_TABLE
+12-20 17:13:02.400 D/android.hardware.audio.service(): ACDBFILE_MGR: Property for the pid 0001327F not found
+12-20 17:13:02.400 D/android.hardware.audio.service(): ACDB_COMMAND: Failed to fetch the property info for pid 0001327F 
+12-20 17:13:02.400 D/ACDB-LOADER(): ACDB -> AUDIO_SET_VOCPROC_CAL
+12-20 17:13:02.400 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOC_PROC_DEVICE_CFG
+12-20 17:13:02.400 D/ACDB-LOADER(): ACDB -> AUDIO_SET_VOCPROC_DEV_CFG_CAL
+12-20 17:13:02.400 D/ACDB-LOADER(): ACDB -> send_voice_columns, rxacdb_id 15, txacdb_id 58, table 4
+12-20 17:13:02.400 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOC_COLUMNS_INFO_V2
+12-20 17:13:02.400 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOC_PROC_DYNAMIC_TABLE_SIZE
+12-20 17:13:02.401 D/android.hardware.audio.service(): ACDBFILE_MGR: Property for the pid 0001327F not found
+12-20 17:13:02.401 D/android.hardware.audio.service(): ACDB_COMMAND: Failed to fetch the property info for pid 0001327F 
+12-20 17:13:02.404 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOC_PROC_DYNAMIC_TABLE
+12-20 17:13:02.404 D/android.hardware.audio.service(): ACDBFILE_MGR: Property for the pid 0001327F not found
+12-20 17:13:02.404 D/android.hardware.audio.service(): ACDB_COMMAND: Failed to fetch the property info for pid 0001327F 
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> AUDIO_SET_VOCPROC_VOL_CAL
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> send_voice_columns, rxacdb_id 15, txacdb_id 58, table 6
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOC_COLUMNS_INFO_V2
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOC_STREAM_STATIC_TABLE_SIZE
+12-20 17:13:02.411 D/android.hardware.audio.service(): ACDBFILE_MGR: Property for the pid 0001327F not found
+12-20 17:13:02.411 D/android.hardware.audio.service(): ACDB_COMMAND: Failed to fetch the property info for pid 0001327F 
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_VOC_STREAM_STATIC_TABLE
+12-20 17:13:02.411 D/android.hardware.audio.service(): ACDBFILE_MGR: Property for the pid 0001327F not found
+12-20 17:13:02.411 D/android.hardware.audio.service(): ACDB_COMMAND: Failed to fetch the property info for pid 0001327F 
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> AUDIO_SET_VOCPROC_STREAM_CAL
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> send_afe_topology
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_TOPOLOGY_ID
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> GET_AFE_TOPOLOGY_ID for adcd_id 58, Topology Id 112fb
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> send_afe_cal
+12-20 17:13:02.411 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_COMMON_TABLE_SIZE
+12-20 17:13:02.412 D/ACDB-LOADER(): Error: ACDB_CMD_GET_AFE_COMMON_TABLE_SIZE Returned = -19
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_COMMON_TABLE
+12-20 17:13:02.412 D/ACDB-LOADER(): Error: ACDB AFE returned = -19
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> AUDIO_SET_AFE_CAL cal_type[17] acdb_id[58]
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> send_afe_topology
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_TOPOLOGY_ID
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> GET_AFE_TOPOLOGY_ID for adcd_id 15, Topology Id 112fc
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> send_afe_cal
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_COMMON_TABLE_SIZE
+12-20 17:13:02.412 D/ACDB-LOADER(): Error: ACDB_CMD_GET_AFE_COMMON_TABLE_SIZE Returned = -19
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_COMMON_TABLE
+12-20 17:13:02.412 D/ACDB-LOADER(): Error: ACDB AFE returned = -19
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> AUDIO_SET_AFE_CAL cal_type[16] acdb_id[15]
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> send_hw_delay : acdb_id = 58 path = 1
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> ACDB_AVSYNC_INFO: ACDB_CMD_GET_DEVICE_PROPERTY
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> send_hw_delay : acdb_id = 15 path = 0
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> ACDB_AVSYNC_INFO: ACDB_CMD_GET_DEVICE_PROPERTY
+12-20 17:13:02.412 D/ACDB-LOADER(): ACDB -> Sent VocProc Cal!
+12-20 17:13:02.412 E/audio_hw_utils(): audio_extn_utils_update_stream_app_type_cfg_for_usecase: app type cfg not supported for usecase type (3)
+12-20 17:13:02.414 D/audio_route(): Apply path: echo-reference-voip speaker
+12-20 17:13:02.417 I/audio_hw_utils(): audio_extn_utils_send_app_type_cfg: not a playback/capture path, no need to cfg app type
+12-20 17:13:02.417 D/audio_hw_primary(): enable_audio_route: apply mixer and update path: voip-call speaker
+12-20 17:13:02.417 D/audio_route(): Apply path: voip-call speaker
+12-20 17:13:02.420 D/audio_hw_primary(): select_devices: done
+12-20 17:13:02.826 I/VoipAudioTest(): mic rms=-91.8 dBFS peak=-78.3 dBFS zeroBlocks=8/10 routed=BUILTIN_MIC#13
+12-20 17:13:03.327 I/VoipAudioTest(): mic rms=-120.0 dBFS peak=-120.0 dBFS zeroBlocks=25/25 routed=BUILTIN_MIC#13
+12-20 17:13:03.829 I/VoipAudioTest(): mic rms=-120.0 dBFS peak=-120.0 dBFS zeroBlocks=25/25 routed=BUILTIN_MIC#13
+12-20 17:13:04.330 I/VoipAudioTest(): mic rms=-37.7 dBFS peak=-19.5 dBFS zeroBlocks=15/25 routed=BUILTIN_MIC#13
+12-20 17:13:04.850 I/VoipAudioTest(): mic rms=-33.4 dBFS peak=-18.8 dBFS zeroBlocks=0/26 routed=BUILTIN_MIC#13
+12-20 17:13:05.370 I/VoipAudioTest(): mic rms=-35.4 dBFS peak=-18.8 dBFS zeroBlocks=0/26 routed=BUILTIN_MIC#13
+12-20 17:13:05.870 I/VoipAudioTest(): mic rms=-38.2 dBFS peak=-25.8 dBFS zeroBlocks=0/25 routed=BUILTIN_MIC#13
+12-20 17:13:06.387 I/VoipAudioTest(): mic rms=-39.3 dBFS peak=-22.2 dBFS zeroBlocks=0/26 routed=BUILTIN_MIC#13
+12-20 17:13:06.890 I/VoipAudioTest(): mic rms=-35.2 dBFS peak=-19.4 dBFS zeroBlocks=0/25 routed=BUILTIN_MIC#13
+12-20 17:13:07.411 I/VoipAudioTest(): mic rms=-37.7 dBFS peak=-25.2 dBFS zeroBlocks=0/26 routed=BUILTIN_MIC#13
+12-20 17:13:07.911 I/VoipAudioTest(): mic rms=-36.1 dBFS peak=-31.1 dBFS zeroBlocks=0/25 routed=BUILTIN_MIC#13
+12-20 17:13:08.410 I/VoipAudioTest(): mic rms=-43.0 dBFS peak=-22.7 dBFS zeroBlocks=10/25 routed=BUILTIN_MIC#13
+12-20 17:13:08.930 I/VoipAudioTest(): mic rms=-46.2 dBFS peak=-31.5 dBFS zeroBlocks=1/26 routed=BUILTIN_MIC#13
+12-20 17:13:09.430 I/VoipAudioTest(): mic rms=-46.6 dBFS peak=-29.0 dBFS zeroBlocks=5/25 routed=BUILTIN_MIC#13
+12-20 17:13:09.930 I/VoipAudioTest(): mic rms=-53.6 dBFS peak=-33.0 dBFS zeroBlocks=6/25 routed=BUILTIN_MIC#13
+12-20 17:13:10.268 D/audio_hw_primary(): in_standby: enter: stream (0xf04863d0) usecase(44: voip-call)
+12-20 17:13:10.524 D/audio_hw_primary(): disable_audio_route: reset and update mixer path: voip-call speaker
+12-20 17:13:10.528 D/audio_hw_primary(): disable_snd_device: snd_device(80: voip-comm-speaker)
+12-20 17:13:10.528 V/audio_hw_sec(): sec_dsm_spkr_prot_control_tx_topology() enable:0, dsm_is_enabled:1
+12-20 17:13:10.558 D/audio_hw_primary(): disable_snd_device: snd_device(277: vi-feedback)
+12-20 17:13:10.558 D/audio_hw_primary(): disable_audio_route: reset and update mixer path: spkr-vi-feedback
+12-20 17:13:10.560 V/audio_hw_sec(): sec_dsm_spkr_prot_control_tx_topology() dsm disabled
+12-20 17:13:10.616 D/audio_hw_primary(): disable_snd_device: snd_device(224: voip-comm-speaker-mic)
+12-20 17:13:10.622 D/audio_hw_primary(): VOIP input entered standby
+12-20 17:13:10.628 D/audio_hw_primary(): adev_release_audio_patch: Remove patch with handle 15
+12-20 17:13:10.628 I/audio_hw_sec(): sec_route_input_stream: enter: in->is_st_session(0)
+12-20 17:13:10.628 D/audio_hw_primary(): route_input_stream: exit: status(0)
+12-20 17:13:10.646 D/audio_hw_primary(): NS enable 0
+12-20 17:13:10.648 D/audio_hw_primary(): AEC enable 0
+12-20 17:13:10.653 I/VoipAudioTest(): record end
+12-20 17:13:10.653 I/VoipAudioTest(): STOP
+12-20 17:13:10.660 D/audio_hw_primary(): adev_close_input_stream: enter:stream_handle(0xf04863d0)
+12-20 17:13:10.660 D/audio_hw_primary(): io_streams_map_remove: Removed stream with handle 174
+12-20 17:13:10.662 D/audio_hw_primary(): in_standby: enter: stream (0xf04863d0) usecase(24: audio-record)
+12-20 17:13:10.662 D/audio_hw_sec(): sec_set_sound_trigger_suspend_state suspend_state 0x10
+12-20 17:13:10.677 I/VoipAudioTest(): state mode=NORMAL commDevice=SPEAKER#2 voiceCallVol=12/15 musicVol=12/25 micMute=false

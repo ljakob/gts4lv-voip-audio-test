@@ -1,0 +1,80 @@
+12-20 17:11:31.302 I/VoipAudioTest(): label: M3-normal-voice-16000
+12-20 17:11:31.303 I/VoipAudioTest(): intent: action=record secs=5 mode=NORMAL out=SPEAKER usage=VOICE_COMMUNICATION source=VOICE_COMMUNICATION rate=16000
+12-20 17:11:31.304 I/VoipAudioTest(): setMode(NORMAL) -> getMode()=NORMAL
+12-20 17:11:31.306 I/VoipAudioTest(): clearCommunicationDevice()
+12-20 17:11:31.309 I/VoipAudioTest(): state mode=NORMAL commDevice=SPEAKER#2 voiceCallVol=12/15 musicVol=12/25 micMute=false
+12-20 17:11:31.309 I/VoipAudioTest(): START play=false record=true loopback=false mode=NORMAL out=SPEAKER usage=VOICE_COMMUNICATION source=VOICE_COMMUNICATION rate=16000
+12-20 17:11:31.320 D/audio_hw_primary(): adev_open_input_stream: enter: sample_rate(16000) channel_mask(0x10) devices(0x80000004)        stream_handle(0xf0483c70) io_handle(110) source(7) format 1
+12-20 17:11:31.320 W/audio_hw_utils(): audio_extn_utils_update_stream_input_app_type_cfg: App type could not be selected. Falling back to default
+12-20 17:11:31.320 D/audio_hw_primary(): io_streams_map_insert: Added stream in io_streams_map with handle 110
+12-20 17:11:31.320 D/audio_hw_primary(): adev_open_input_stream: preprocessing_latency = 0
+12-20 17:11:31.322 I/AudioFlinger(): AudioFlinger's thread 0x75818f5a78 tid=14585 ready to run
+12-20 17:11:31.322 D/audio_hw_primary(): in_standby: enter: stream (0xf0483c70) usecase(35: audio-record-voip)
+12-20 17:11:31.325 D/audio_hw_primary(): in_standby: enter: stream (0xf0483c70) usecase(35: audio-record-voip)
+12-20 17:11:31.342 I/VoipAudioTest(): AudioRecord source=VOICE_COMMUNICATION rate=16000 minBuf=1280 state=1 session=689
+12-20 17:11:31.346 D/audio_hw_primary(): adev_create_audio_patch: enter: num sources 1, num_sinks 1, handle 0
+12-20 17:11:31.346 D/audio_hw_primary(): adev_create_audio_patch: Capture patch from device 80000004 to mix 110
+12-20 17:11:31.346 D/audio_hw_primary(): update_patch: enter
+12-20 17:11:31.346 I/audio_hw_sec(): sec_route_input_stream: enter: in->is_st_session(0)
+12-20 17:11:31.346 D/audio_hw_primary(): route_input_stream: exit: status(0)
+12-20 17:11:31.346 D/audio_hw_primary(): adev_create_audio_patch: Added a new patch with handle 7
+12-20 17:11:31.354 D/audio_hw_primary(): AEC enable 1
+12-20 17:11:31.357 D/audio_hw_primary(): NS enable 1
+12-20 17:11:31.358 D/audio_hw_sec(): sec_set_sound_trigger_suspend_state suspend_state 0x20
+12-20 17:11:31.358 D/audio_hw_primary(): start_input_stream: enter: stream(0xf0483c70)usecase(35: audio-record-voip)
+12-20 17:11:31.359 D/audio_hw_primary(): select_devices for use case (audio-record-voip)
+12-20 17:11:31.359 V/audio_hw_sec(): sec_platform_get_input_snd_device_by_source: enter: out_device(0x2) in_device(0x80000004)
+12-20 17:11:31.359 D/audio_hw_primary(): select_devices: changing use case audio-record-voip input device from(0: , acdb -1) to (133: rec-main-mic, acdb 4)
+12-20 17:11:31.359 D/audio_hw_primary(): check_usecases_capture_codec_backend:becf: force routing 0
+12-20 17:11:31.359 D/audio_hw_primary(): enable_snd_device: snd_device(133: rec-main-mic)
+12-20 17:11:31.360 D/audio_route(): Apply path: rec-main-mic
+12-20 17:11:31.363 D/audio_route(): Apply path: echo-reference
+12-20 17:11:31.365 D/audio_hw_utils(): audio_extn_utils_send_app_type_cfg: usecase->in_snd_device rec-main-mic
+12-20 17:11:31.366 I/audio_hw_utils(): send_app_type_cfg_for_device CAPTURE app_type 69946, acdb_dev_id 4, sample_rate 16000, snd_device_be_idx 152
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> send_audio_cal, acdb_id = 4, path = 1, app id = 0x1113a, sample rate = 16000, afe_sample_rate = 48000
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> send_asm_topology
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_STREAM_TOPOLOGY_ID
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> send_adm_topology
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_COMMON_TOPOLOGY_ID
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> send_audtable
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_COMMON_TABLE_SIZE
+12-20 17:11:31.366 D/ACDB-LOADER(): Error: ACDB_CMD_GET_AUDPROC_COMMON_TABLE_SIZE Returned = -19
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_COMMON_TABLE
+12-20 17:11:31.366 D/ACDB-LOADER(): Error: ACDB audproc returned = -19
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> AUDIO_SET_AUDPROC_CAL cal_type[11] acdb_id[4] app_type[69946]
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_STREAM_TABLE_SIZE
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> send_audstrmtable
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AUDPROC_STREAM_TABLE_V2
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> audstrm_cal->cal_type.cal_data.cal_size = 16
+12-20 17:11:31.366 D/ACDB-LOADER(): ACDB -> send_afe_topology
+12-20 17:11:31.367 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_TOPOLOGY_ID
+12-20 17:11:31.367 D/ACDB-LOADER(): ACDB -> GET_AFE_TOPOLOGY_ID for adcd_id 4, Topology Id 112fb
+12-20 17:11:31.367 D/ACDB-LOADER(): ACDB -> send_afe_cal
+12-20 17:11:31.367 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_COMMON_TABLE_SIZE
+12-20 17:11:31.367 D/ACDB-LOADER(): Error: ACDB_CMD_GET_AFE_COMMON_TABLE_SIZE Returned = -19
+12-20 17:11:31.367 D/ACDB-LOADER(): ACDB -> ACDB_CMD_GET_AFE_COMMON_TABLE
+12-20 17:11:31.367 D/ACDB-LOADER(): Error: ACDB AFE returned = -19
+12-20 17:11:31.367 D/ACDB-LOADER(): ACDB -> AUDIO_SET_AFE_CAL cal_type[17] acdb_id[4]
+12-20 17:11:31.367 D/ACDB-LOADER(): ACDB -> send_hw_delay : acdb_id = 4 path = 1
+12-20 17:11:31.367 D/ACDB-LOADER(): ACDB -> ACDB_AVSYNC_INFO: ACDB_CMD_GET_DEVICE_PROPERTY
+12-20 17:11:31.367 D/audio_hw_primary(): enable_audio_route: apply mixer and update path: audio-record-voip
+12-20 17:11:31.367 E/audio_route(): unable to find path 'audio-record-voip'
+12-20 17:11:31.367 D/audio_hw_primary(): select_devices: done
+12-20 17:11:31.369 I/VoipAudioTest(): record startRecording(): recordingState=3 routed=BUILTIN_MIC#12
+12-20 17:11:31.369 E/audio_hw_primary(): start_input_stream: pcm_prepare returned -1
+12-20 17:11:31.371 D/audio_hw_primary(): disable_audio_route: reset and update mixer path: audio-record-voip
+12-20 17:11:31.371 E/audio_route(): unable to find path 'audio-record-voip'
+12-20 17:11:31.372 D/audio_hw_primary(): disable_snd_device: snd_device(133: rec-main-mic)
+12-20 17:11:31.372 I/audio_hw_sec(): sec_dsm_spkr_prot_feedback_enable: spk is not enabled, turn off vi-feedback
+12-20 17:11:31.372 V/audio_hw_sec(): sec_dsm_spkr_prot_control_tx_topology() enable:0, dsm_is_enabled:0
+12-20 17:11:31.423 D/audio_hw_primary(): start_input_stream: exit: status(-1)
+12-20 17:11:31.423 D/audio_hw_primary(): in_standby: enter: stream (0xf0483c70) usecase(35: audio-record-voip)
+12-20 17:11:31.444 D/audio_hw_primary(): start_input_stream: enter: stream(0xf0483c70)usecase(35: audio-record-voip)
+12-20 17:11:31.445 D/audio_hw_primary(): select_devices for use case (audio-record-voip)
+12-20 17:11:31.445 V/audio_hw_sec(): sec_platform_get_input_snd_device_by_source: enter: out_device(0x2) in_device(0x80000004)
+12-20 17:11:31.445 D/audio_hw_primary(): check_usecases_capture_codec_backend:becf: force routing 0
+12-20 17:11:31.445 D/audio_hw_primary(): enable_snd_device: snd_device(133: rec-main-mic)
+12-20 17:11:31.446 D/audio_route(): Apply path: rec-main-mic
+12-20 17:11:31.449 D/audio_route(): Apply path: echo-reference
+12-20 17:11:31.452 D/audio_hw_utils(): audio_extn_utils_send_app_type_cfg: usecase->in_snd_device rec-main-mic
+12-20 17:11:31.452 I/audio_hw_utils(): send_app_type_cfg_for_device CAPTURE app_type 69946, acdb_dev_id 4, sample_rate 16000, snd_device_be_idx 152
